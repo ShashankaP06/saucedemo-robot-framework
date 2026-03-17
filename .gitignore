@@ -1,0 +1,36 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.so
+.env
+.eggs/
+*.egg-info/
+*.egg
+
+# Robot Framework output (keep structure; ignore generated)
+reports/*.html
+reports/*.xml
+reports/*.log
+reports/screenshots/
+!reports/.gitkeep
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Pabot
+pabot_results/
+*.pabot
+
+# Logs
+*.log
+log.html
+output.xml
+report.html

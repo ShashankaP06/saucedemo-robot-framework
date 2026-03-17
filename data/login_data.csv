@@ -1,0 +1,8 @@
+username,password,expected_result,description
+standard_user,secret_sauce,success,Valid login
+problem_user,secret_sauce,success,Valid login (problem user)
+performance_glitch_user,secret_sauce,success,Valid login (glitch user)
+locked_out_user,secret_sauce,fail,Locked out user
+invalid_user,wrong_password,fail,Invalid credentials
+standard_user,wrong_password,fail,Wrong password
+,,fail,Blank credentials
